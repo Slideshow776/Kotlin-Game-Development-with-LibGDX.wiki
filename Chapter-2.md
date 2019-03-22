@@ -67,3 +67,5 @@ The ApplicationListener interface follows the standard Android activity life-cyc
 An actor has a list of in progress actions that are applied to the actor (often over time). These are generally used to change the presentation of the actor (moving it, resizing it, etc). See act(float), Action, and its many subclasses.
 
 **import com.badlogic.gdx.scenes.scene2d.Stage** - A 2D scene graph containing hierarchies of actors. Stage handles the viewport and distributes input events.
+
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-1) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-3)
