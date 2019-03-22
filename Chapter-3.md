@@ -17,6 +17,37 @@ In computer graphics, texture filtering or texture smoothing is the method used 
 ![Texture filtering: nearest vs Linear](https://www.gamedevelopment.blog/wp-content/uploads/2017/11/nearest-vs-linear-texture-filter.png)
 ![Texture filtering: nearest vs Linear](https://love2d.org/w/images/8/8f/ComparisonFilters.png)
 
+## Physics and Movement
+### Velocity
+How an object's position  (speed and direction) changes over time.
+* Position (x, y) [m]
+* velocity <x, y> [m/s]
+
+![figure of a vector](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVziijmlIcnAnqHetkzw7e3lhLhooLLbsZ2SgfioxXAuP80mIU)
+
+The image above is a visual representation of the vector <Vx, Va> with length V and direction angle ø.
+LibGDX uses its own Vector2 and Mathutils libraries to handle vector calculations.
+
+### Acceleration
+Acceleration represents how fast velocity is changing
+* Position (x, y) [m]
+* Velocity <x, y> [m/s]
+* Acceleration <x, y> [m/(s^2)]
+
+If an object's initial velocity is <a, b> and there is a constant acceleration of <c, d>, then after t seconds, the formula at that time is <a + tc, b + td>
+
+### Movement
+Movement is implemented by the BaseActor.applyPhysics and keys are set in Turtle.kt
+
+## Collision detection
+All BaseActors have their default collision box set to a rectangle.
+
+![default_collision_box-png](https://user-images.githubusercontent.com/4059636/54528810-527ad780-497e-11e9-9f18-cc6325064b8b.png)
+
+Custom collision box is supported, based on the BaseActor's width and height and dependent on number of points chosen will approximate roundness. E.g. an actor with a width that equals it's height will be an octagon if the number of sides chosen is eight.
+
+![octagon](https://user-images.githubusercontent.com/4059636/54529294-d08bae00-497f-11e9-8212-59e74d8095a9.png)
+
 ## New Imports
 **import com.badlogic.gdx.utils.array** - A resizable, ordered or unordered array of objects. If unordered, this class avoids a memory copy when removing elements (the last element is moved to the removed element's position).
 
@@ -28,3 +59,4 @@ In computer graphics, texture filtering or texture smoothing is the method used 
 
 **import com.badlogic.gdx.g2d.Animation.PlayMode** - Defines possible playback modes for an Animation.
 
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-2)|[Next]()
