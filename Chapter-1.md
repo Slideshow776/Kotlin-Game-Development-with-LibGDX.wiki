@@ -26,4 +26,4 @@ A texture is an object that stores image-related data: the dimensions (width and
 ## Driver Class
 A driver class is a class whose purpose is to drive the execution of another class, which often involves creating an instance of the class and calling one or more of its methods. Gives potential to create driver classes for multiple platforms.
 
-[Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-2)
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-2)
