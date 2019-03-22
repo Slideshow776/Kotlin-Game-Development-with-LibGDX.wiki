@@ -59,4 +59,4 @@ Custom collision box is supported, based on the BaseActor's width and height and
 
 **import com.badlogic.gdx.g2d.Animation.PlayMode** - Defines possible playback modes for an Animation.
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-2)|[Next]()
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-2) | [Next]()
