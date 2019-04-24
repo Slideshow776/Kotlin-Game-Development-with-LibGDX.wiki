@@ -17,6 +17,8 @@ A simple "Hello, World!" example
 
 **import com.badlogic.gdx.graphics.Texture** - A Texture wraps a standard OpenGL ES texture. A Texture must be disposed when it is no longer used.
 
+**com.badlogic.gdx.backends.lwjgl.LwjglApplication** - An OpenGL surface fullscreen or in a lightweight window.
+
 ## LWJGL
 Lightweight Java Game Application (LWJGL) simplifies game development by accessing desktop computer hardware resources. Sets up the window and manages the graphics and audio, keyboard and mouse input, and file access.
 
@@ -25,5 +27,3 @@ A texture is an object that stores image-related data: the dimensions (width and
 
 ## Driver Class
 A driver class is a class whose purpose is to drive the execution of another class, which often involves creating an instance of the class and calling one or more of its methods. Gives potential to create driver classes for multiple platforms.
-
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-2)
