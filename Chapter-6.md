@@ -72,4 +72,4 @@ Music instances are automatically paused and resumed when an Application is paus
 Note: any values provided will not be clamped, it is the developer's responsibility to do so.
 
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-5)| [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-8)
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-5) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-8)
