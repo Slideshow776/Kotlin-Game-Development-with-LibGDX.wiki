@@ -75,4 +75,4 @@ There are two possible bugs:
 
 No new imports
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-6)
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-7)
