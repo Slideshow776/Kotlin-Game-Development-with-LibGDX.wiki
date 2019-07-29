@@ -118,4 +118,4 @@ As suggested by the book the game "Crazy Eights" was added.
 
 To win all cards from the hand must be placed  upon the pile in the middle. Card placed must match the color or value, eights can be layed down anytime.
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-8)
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-8) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-10)
