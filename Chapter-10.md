@@ -54,4 +54,5 @@ for (obj in tma.getTileList("Starfish")) {
 
 **import com.badlogic.gdx.maps.tiled.renderers.OrthoCachedTiledMapRenderer** - Renders ortho tiles by caching geometry on the GPU.
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-9)
+
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-9) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-11)
