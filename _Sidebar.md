@@ -14,3 +14,4 @@
 * [Chapter 9](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-9)
 * [Chapter 10](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-10)
 * [Chapter 11](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-11)
+* [Chapter 12](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-12)
