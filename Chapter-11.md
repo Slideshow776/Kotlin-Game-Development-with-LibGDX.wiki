@@ -89,4 +89,4 @@ A few unwanted observations that never got corrected.
 
 No new imports
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-10)
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-10) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-12)
