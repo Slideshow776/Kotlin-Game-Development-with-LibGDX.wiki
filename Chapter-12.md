@@ -138,4 +138,4 @@ As detailed by [Conner Anderson](https://www.youtube.com/playlist?list=PLD_bW3UT
 ## New Imports
 No new imports
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-11)
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-11) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-13)
