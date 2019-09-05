@@ -101,4 +101,4 @@ ChangeListener.ChangeEvent is fired when the touchpad knob is moved. Cancelling 
 
 **import com.badlogic.gdx.scenes.scene2d.ui.Touchpad.TouchpadStyle** - The style for a Touchpad.
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-12)
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-12) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-14)
