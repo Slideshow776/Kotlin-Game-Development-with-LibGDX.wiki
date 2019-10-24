@@ -109,4 +109,4 @@ This topic is far too broad and advanced to be covered in a chapter's summary. T
 
 **import com.badlogic.gdx.graphics.glutils.ShaderProgram** - A shader program encapsulates a vertex and fragment shader pair linked to form a shader program 
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-14)
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-14) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-16)
