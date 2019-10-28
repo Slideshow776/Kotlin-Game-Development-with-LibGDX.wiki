@@ -25,4 +25,9 @@ Use [project management](https://help.github.com/en/github/managing-your-work-on
 
 
 ## Participating in Game Jams
-...
+* [Global Game Jam](https://globalgamejam.org)
+* [Ludum Dare](https://ldjam.com)
+* [One Game a Month](https://www.onegameamonth.com)
+
+
+
