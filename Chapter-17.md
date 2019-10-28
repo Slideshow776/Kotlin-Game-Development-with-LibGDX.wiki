@@ -1,6 +1,28 @@
 # The Journey Continues (wip)
 
 ## Working on Projects
+Make sure you understand your code on both a local and global level.
+
+Learn by doing, by actual writing and designing code independently.
+>**Learning by doing** refers to a theory of education expounded by American philosopher John Dewey. It's a hands-on approach to learning, meaning students must interact with their environment in order to adapt and learn. --<cite>[wikipedia](https://en.wikipedia.org/wiki/Learning-by-doing)</cite>
+
+A great start for a new project would be creating something simple, or perhaps even make a [clone](https://github.com/Slideshow776/Legacy-Games/tree/master/Flappy%20Bird) of something.
+
+Use [project management](https://help.github.com/en/github/managing-your-work-on-github/about-project-boards) and create a [game design document](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-4), also prioritize by creating [a minimalistic demo](https://en.wikipedia.org/wiki/Minimum_viable_product), share demos with friends and watch them play is also great feedback.
+
+
 ## Obtaining Art Resources
+* [Kenney Game Assets](https://kenney.nl)
+* [GameArtPuppy](https://www.gameartguppy.com)
+* [OpenGameArt](https://opengameart.org)
+* [The Spriters Resource](https://www.spriters-resource.com)
+* [Cool Text](https://cooltext.com)
+* [Textures.com](https://www.textures.com)
+* [Bfxr](https://www.bfxr.net)
+* [Freesound](https://freesound.org)
+* [Incompetech](https://incompetech.com)
+* [Audionautix](https://audionautix.com)
+
+
 ## Participating in Game Jams
 ...
