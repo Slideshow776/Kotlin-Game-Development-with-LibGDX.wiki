@@ -52,3 +52,12 @@ Playing different games and trying to understand them from a developers point of
 * [Gamasutra](https://www.gamasutra.com)
 * [GameDev.net](https://www.gamedev.net)
 * [HobbyGameDev](https://www.hobbygamedev.com)
+
+## Finding Distribution Outlets
+* [indiedb.com](https://www.indiedb.com)
+* [gamejolt.com](gamejolt.com)
+* [itch.io](https://itch.io)
+* [gamedev.net](https://www.gamedev.net)
+* [tigersource.com](https://www.tigsource.com)
+* [forums.indiegamer.com](forums.indiegamer.com)
+* [libgdx.com](https://libgdx.badlogicgames.com/gallery.html)
