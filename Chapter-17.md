@@ -1,4 +1,4 @@
-# The Journey Continues (wip)
+# The Journey Continues
 
 ## Continue Developing
 
@@ -6,7 +6,7 @@
 Make sure you understand your code on both a local and global level.
 
 Learn by doing, by actual writing and designing code independently.
->**Learning by doing** refers to a theory of education expounded by American philosopher John Dewey. It's a hands-on approach to learning, meaning students must interact with their environment in order to adapt and learn. --<cite>[wikipedia](https://en.wikipedia.org/wiki/Learning-by-doing)</cite>
+>**Learning by doing** refers to a theory of education expounded by American philosopher John Dewey. It's a hands-on approach to learning, meaning students must interact with their environment to adapt and learn. --<cite>[wikipedia](https://en.wikipedia.org/wiki/Learning-by-doing)</cite>
 
 A great start for a new project would be creating something simple, or perhaps even make a [clone](https://github.com/Slideshow776/Legacy-Games/tree/master/Flappy%20Bird) of something.
 
@@ -34,7 +34,7 @@ Use [project management](https://help.github.com/en/github/managing-your-work-on
 ##Broadening Your Horizons
 
 ## Play different games
-Playing different games and trying to understand them from a developers point of view will help mature developing and design skills.
+Playing different games and trying to understand them from a developer's point of view will help mature developing and design skills.
 
 ## Increasing Your Skill Set
 * [Inkscape](https://inkscape.org) [tutorials](https://2d-game-art-tutorials.zeef.com/chris.hildenbrand): Software for creating vector graphic
