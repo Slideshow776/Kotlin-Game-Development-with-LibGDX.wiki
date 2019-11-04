@@ -31,7 +31,7 @@ Use [project management](https://help.github.com/en/github/managing-your-work-on
 * [Ludum Dare](https://ldjam.com)
 * [One Game a Month](https://www.onegameamonth.com)
 
-##Broadening Your Horizons
+## Broadening Your Horizons
 
 ## Play different games
 Playing different games and trying to understand them from a developer's point of view will help mature developing and design skills.
