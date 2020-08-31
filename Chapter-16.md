@@ -96,4 +96,4 @@ As suggested by the book the Rectangle Destroyer 3D game was created. Although m
 **import com.badlogic.gdx.math.Matrix4** - Encapsulates a column major 4 by 4 matrix. Like the Vector3 class it allows the chaining of methods by returning a reference to itself. For example:
                                             Matrix4 mat = new Matrix4().trn(position).mul(camera.combined);
 
-[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-15)
+[Previous](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-15) | [Next](https://github.com/Slideshow776/Kotlin-Game-Development-with-LibGDX/wiki/Chapter-17)
